@@ -1,0 +1,1 @@
+- [Expo package freshness](expo-package-freshness.md) — Replit may block a later Expo SDK patch until its minimum-release window passes; keep the working scaffold version rather than bypassing the guard.

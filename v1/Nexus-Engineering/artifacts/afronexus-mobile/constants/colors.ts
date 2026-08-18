@@ -1,0 +1,30 @@
+const colors = {
+  light: {
+    text: '#f6f8f5',
+    tint: '#8ee532',
+    background: '#070b0c',
+    foreground: '#f6f8f5',
+    card: '#111819',
+    cardForeground: '#f6f8f5',
+    primary: '#8ee532',
+    primaryForeground: '#10230d',
+    secondary: '#171f20',
+    secondaryForeground: '#f6f8f5',
+    muted: '#20292a',
+    mutedForeground: '#8b9692',
+    accent: '#f1c64b',
+    accentForeground: '#171b0b',
+    destructive: '#f46d5b',
+    destructiveForeground: '#fff7f3',
+    border: '#263233',
+    input: '#2c3939',
+    purple: '#8b6dff',
+    teal: '#59d8c8',
+    red: '#f06455',
+    blue: '#5a8ff0',
+    ink: '#070b0c',
+  },
+  radius: 8,
+};
+
+export default colors;

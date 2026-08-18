@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "AfroNexus Wallet"
+description = "A demo MVP of AfroNexus, an AI-powered financial cockpit for African individuals and small businesses. Track multi-currency wallet balances, review transactions, manage beneficiaries, explore spending insights, and ask an AI financial guide for help."
+version = "1.0.0"
+id = "artifacts/afronexus-wallet"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21989
+
+[services.development]
+run = "pnpm --filter @workspace/afronexus-wallet run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/afronexus-wallet", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/afronexus-wallet/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21989"
+BASE_PATH = "/"

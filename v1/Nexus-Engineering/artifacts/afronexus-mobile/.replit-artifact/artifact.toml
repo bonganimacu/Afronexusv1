@@ -1,0 +1,24 @@
+kind = "mobile"
+previewPath = "/mobile/"
+title = "AfroNexus Mobile"
+description = "A native AfroNexus financial companion for iPhone and Android, inspired by the provided product reference. Supports onboarding, wallet spaces, payments, insights, business tools, security, and an AI financial guide in a demo-safe local experience."
+version = "1.0.0"
+id = "artifacts/afronexus-mobile"
+router = "expo-domain"
+
+[[services]]
+name = "expo"
+ensurePreviewReachable = "/status"
+paths = [ "/mobile/" ]
+localPort = 23371
+
+[services.development]
+run = "pnpm --filter @workspace/afronexus-mobile run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/afronexus-mobile", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/afronexus-mobile", "run", "serve" ]
+
+[services.env]
+PORT = "23371"
+BASE_PATH = "/mobile/"
